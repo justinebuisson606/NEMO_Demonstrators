@@ -33,7 +33,8 @@ nav:
       - Qualitative comparison of performances based on spatial resolution : notebooks/demonstator_1-gauss.ipynb
       - Diffusive and dispersive tracer advection schemes on eddies : notebooks/demonstrator_2.ipynb
       - Impact of explicit tracer diffusion schemes over a dispersive tracer advection scheme : notebooks/demonstrator_3.ipynb
-      - Annex 1: notebooks/annex_1.ipynb
+      - Multi-directional advection of a tracer : notebooks/annex_1.ipynb
+      - Sequential flux calculations for multi-dimensional advection : notebooks/ALT.ipynb
       - Annex 3: notebooks/annex_3-a.ipynb
   - Methodology : 
       - Summary : recipes/index.md
@@ -41,6 +42,7 @@ nav:
       - Numerical dispersion (theory) : recipes/dispersion_theory.md
       - Numerical diffusion (theory) : recipes/diffusion_theory.md
       - Phase velocity and dampening curves of CEN2, CEN4, UBS (theory): recipes/cp_theory.md
+      - Sequential flux calculations for multi-dimensional advection : recipes/flux_calculations_theory.md
 
 plugins:
   - search
