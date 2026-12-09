@@ -34,7 +34,7 @@ nav:
       - Diffusive and dispersive tracer advection schemes on eddies : notebooks/demonstrator_2.ipynb
       - Impact of explicit tracer diffusion schemes over a dispersive tracer advection scheme : notebooks/demonstrator_3.ipynb
       - Multi-directional advection of a tracer : notebooks/annex_1.ipynb
-      - Sequential flux calculations for multi-dimensional advection : notebooks/ALT.ipynb
+      - Sequential flux calculations for multi-dimensional advection : notebooks/alt.ipynb
       - Annex 3: notebooks/annex_3-a.ipynb
   - Methodology : 
       - Summary : recipes/index.md
