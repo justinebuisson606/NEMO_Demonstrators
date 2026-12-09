@@ -23,6 +23,7 @@ We have adopted a variant on the standard splitting method  alternating order ea
 
 Therefore for a uniform current the algorithm (ie $\delta_i u = \delta_j v = 0$)follows this structure : 
 
+## Algorithm
 
 if $n = 2p$ : 
 
