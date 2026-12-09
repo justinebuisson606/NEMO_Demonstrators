@@ -10,13 +10,13 @@ To try to solve this problem we used the flux splitting methods that follows :
 We introduce : 
 
 $$
-T_{n + 1/2}  = T_n - \frac{\Delta t}{\Delta x} (\delta_i(uT_n) - T_n\delta_i u )
+T^{n + 1/2}  = T^n - \frac{\Delta t}{\Delta x} (\delta_i(uT^n) - T^n\delta_i u )
 $$
 
 This value is a guess of the tracer value using the flux along the x axis that will help us better estimate the flux along the y axis  : 
 
 $$
-T_{n}  = T_{n + 1/2} - \frac{\Delta t}{\Delta x} (\delta_j(vT_{n+1/2}) - T_{n+1/2}\delta_j v )
+T^{n+1}  = T^{n + 1/2} - \frac{\Delta t}{\Delta x} (\delta_j(vT^{n+1/2}) - T^{n+1/2}\delta_j v )
 $$
 
 We have adopted a variant on the standard splitting method  alternating order each time step to preserve symmetry. 
@@ -27,15 +27,15 @@ Therefore for a uniform current the algorithm (ie $\delta_i u = \delta_j v = 0$)
 
 if $n = 2p$ : 
 
-$\quad T_{n + 1/2}  = T_n - \frac{\Delta t}{\Delta x} \delta_i(uT_n)$
+$\quad T^{n + 1/2}  = T^n - \frac{\Delta t}{\Delta x} \delta_i(uT^n)$
 
-$\quad T_{n}  = T_{n + 1/2} - \frac{\Delta t}{\Delta x} \delta_j(vT_{n+1/2})$
+$\quad T^{n+1}  = T^{n + 1/2} - \frac{\Delta t}{\Delta x} \delta_j(vT^{n+1/2})$
 
 elif $n = 2p + 1$: 
 
 
-$\quad T_{n + 1/2}  = T_n - \frac{\Delta t}{\Delta x} \delta_j(vT_n)$
+$\quad T^{n + 1/2}  = T^n - \frac{\Delta t}{\Delta x} \delta_j(vT^n)$
 
-$\quad T_{n}  = T_{n + 1/2} - \frac{\Delta t}{\Delta x} \delta_i(uT_{n+1/2})$
+$\quad T^{n+1}  = T^{n + 1/2} - \frac{\Delta t}{\Delta x} \delta_i(uT^{n+1/2})$
 
 The expression of each term and operator depends on the spatial scheme.
